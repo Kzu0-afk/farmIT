@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.egg-info/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Django
+staticfiles/
+media/
+
+# VSCode / IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+
